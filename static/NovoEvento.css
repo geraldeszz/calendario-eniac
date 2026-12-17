@@ -1,0 +1,353 @@
+.divCabecalho {
+  background-color: #054161;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+
+#eniac {
+  padding: 15px;
+  max-height: 90px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5; 
+  margin: 0;
+  padding: 0;
+}
+
+.box {
+  margin: 0;
+  background-color: #054161;
+  padding: 10px 10px;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.box2 {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #004060; 
+  padding: 30px;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+fieldset {
+  border: 3px solid #ffe466;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  text-align: left;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.btn-form-action {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  background-color: #ffe466;
+  border: none;
+  border-radius: 10px;
+  color: #054161;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-form-action:hover {
+  background-color: #ffd633;
+  color: #00394f;
+}
+
+.btn-form-action .bi-google {
+  margin-right: 8px;
+}
+
+.inputBox {
+  position: relative;
+  padding: 5px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.inputUser {
+  background: none;
+  border: none;
+  border-bottom: 1px solid white;
+  outline: none;
+  color: white;
+  font-size: 15px;
+  width: 100%;
+  letter-spacing: 2px;
+}
+
+.labelInput {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+.inputUser:focus~.labelInput,
+.inputUser:valid~.labelInput {
+  top: -20px;
+  font-size: 12px;
+  color: white;
+}
+
+.container-flex {
+  display: flex;
+  align-items: stretch; 
+  gap: 20px;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.formulario {
+  flex: 0 0 670px;
+  margin: 0 !important;
+  padding: 0;
+}
+
+#calendar {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 15px;
+  background-color: white; 
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ccc;
+}
+
+/* ================================================= */
+/* NOVA REGRA ADICIONADA PARA O TÍTULO DO CALENDÁRIO */
+/* ================================================= */
+.fc-toolbar-title {
+    text-transform: uppercase;
+    font-size: 1.6em; /* Aumenta um pouco o tamanho para dar mais destaque */
+}
+/* ================================================= */
+
+.checkbox-horizontal-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 10px 0;
+  margin-bottom: 15px;
+}
+
+.checkbox-horizontal-group .checkbox-item {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-horizontal-group input[type="checkbox"] {
+  margin: 0 8px 0 0;
+  width: auto; 
+  height: auto;
+}
+
+.checkbox-horizontal-group label {
+  margin: 0;
+  white-space: nowrap;
+  font-weight: normal;
+  position: static;
+  top: auto;
+  left: auto;
+  pointer-events: auto;
+  transition: none;
+  font-size: 1rem;
+  color: white;
+}
+
+#modalEditarEvento .checkbox-horizontal-group label.form-check-label {
+    color: white;
+}
+
+@media (max-width: 992px) {
+    .container-flex {
+        flex-direction: column;
+        align-items: center; 
+    }
+    .formulario {
+        width: 90%; 
+        max-width: 600px;
+        flex: 0 0 auto;
+    }
+    #calendar {
+        width: 90%;
+        max-width: 90%; 
+        margin-top: 30px !important;
+        margin-right: 0;
+    }
+    .box2 {
+        width: 90%; 
+        padding: 20px;
+    }
+    #tabelaEventos {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 768px) {
+    .divCabecalho {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+    #eniac {
+        max-height: 70px;
+        padding: 10px;
+    }
+    .box {
+        padding: 15px;
+    }
+    fieldset {
+        padding: 15px;
+    }
+    input[type="text"],
+    input[type="date"],
+    textarea {
+        font-size: 14px;
+        padding: 8px;
+    }
+    .btn-form-action {
+        padding: 12px;
+        font-size: 14px;
+    }
+    .box2 {
+        padding: 15px;
+    }
+    #pesquisa {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+    #btnPesquisar {
+        width: 90%;
+    }
+    #tabelaEventos th,
+    #tabelaEventos td {
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    #eniac {
+        max-height: 60px;
+    }
+    .formulario {
+        width: 95%;
+    }
+    #calendar {
+        width: 95%;
+        max-width: 95%;
+    }
+    .box {
+        padding: 10px;
+    }
+    fieldset {
+        padding: 10px;
+    }
+    input[type="text"],
+    input[type="date"],
+    textarea {
+        font-size: 13px;
+        padding: 6px;
+    }
+    .btn-form-action {
+        padding: 10px;
+        font-size: 13px;
+    }
+    .box2 {
+        width: 95%;
+        padding: 10px;
+    }
+    #pesquisa,
+    #btnPesquisar {
+        width: 95%;
+    }
+    #tabelaEventos {
+        font-size: 0.8em;
+    }
+    #tabelaEventos th,
+    #tabelaEventos td {
+        padding: 6px;
+    }
+}
+
+.modal-content {
+  background-color: #054161;
+  color: white;
+  border-radius: 15px;
+  border: none;
+}
+
+.modal-header {
+  border-bottom: 1px solid #ffe466;
+}
+
+.modal-header .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.modal-body fieldset {
+  border: 3px solid #ffe466;
+  text-align: left;
+}
+
+#modalEditarEvento .checkbox-horizontal-group label.form-check-label {
+    color: white;
+}
+
+.modal-footer {
+  border-top: 1px solid #ffe466;
+}
+
+.modal-footer .btn {
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 10px 20px;
+}
+.modal-footer .btn-danger {
+  background-color: #dc3545;
+}
+.modal-footer .btn-warning {
+  background-color: #ffc107;
+  color: #054161;
+}
+.modal-footer .btn-success {
+  background-color: #198754;
+}
+.modal-footer .btn-secondary {
+  background-color: #6c757d;
+}
